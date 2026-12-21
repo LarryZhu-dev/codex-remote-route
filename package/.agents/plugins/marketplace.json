@@ -1,0 +1,21 @@
+{
+  "name": "codex-remote-windows",
+  "interface": {
+    "displayName": "Codex Remote Windows",
+    "description": "Official Android Remote with local CC Switch model routing."
+  },
+  "plugins": [
+    {
+      "name": "android-remote",
+      "source": {
+        "source": "local",
+        "path": "./plugins/android-remote"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer tools"
+    }
+  ]
+}

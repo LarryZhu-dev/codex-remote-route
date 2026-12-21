@@ -1,0 +1,31 @@
+{
+  "description": "检查 CC Switch 的第三方路由，路由中断时暂停提交或压缩。",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "@@EXEC@@ --submit",
+            "timeout": 8,
+            "onFailure": "block",
+            "statusMessage": "正在确认本地模型路由"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "@@EXEC@@ --compact",
+            "timeout": 8,
+            "onFailure": "block",
+            "statusMessage": "正在确认本地模型路由"
+          }
+        ]
+      }
+    ]
+  }
+}

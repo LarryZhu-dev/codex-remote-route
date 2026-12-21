@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "android-remote",
+  "version": "2.0.0",
+  "description": "在官方设备配对前核对 CC Switch 模型路由。发送消息或压缩上下文前，检查电脑是否仍在使用选中的第三方路由。",
+  "author": {
+    "name": "Codex Remote Windows"
+  },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/remote-route/SKILL.md",
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "手机连接助手",
+        "shortDescription": "安卓 ChatGPT 连接电脑上的 Codex",
+        "longDescription": "在官方设备配对前核对 CC Switch 模型路由。发送消息或压缩上下文前，检查电脑是否仍在使用选中的第三方路由。",
+        "developerName": "Remote Route",
+        "category": "Developer tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "brandColor": "#0F766E",
+        "defaultPrompt": [
+          "检查 Codex Remote 和 CC Switch 路由",
+          "验证手机任务是否进入第三方模型路由"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

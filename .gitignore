@@ -1,0 +1,17 @@
+/build/
+.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.log
+*.db*
+*.sqlite*
+*.env
+.env.*
+auth.json
+config.toml
+settings.json
+live-state.json
+.DS_Store
